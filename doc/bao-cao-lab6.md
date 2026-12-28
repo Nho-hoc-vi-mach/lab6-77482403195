@@ -31,9 +31,9 @@ Thu chu ky ngan (CLOCK_PERIOD = .... ns):
 
 | Chi so | Gia tri |
 |---|---|
-| Setup worst slack (ns) | |
-| So vi pham setup | |
-| Goc PVT xau nhat (setup) | |
+| Setup worst slack (ns) |-2.7164 |
+| So vi pham setup |256 |
+| Goc PVT xau nhat (setup) |max_ss_1v60 |
 
 - Tan so toi da uoc luong (MHz): 148.88
 
